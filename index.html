@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Nadia 💖</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎂</text></svg>">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            primary: '#F8BBD0', // Primary pink
+                            soft: '#FCE4EC',    // Soft pink
+                            accent: '#F06292',  // Accent rose
+                            dark: '#4A2C2A',    // Dark text
+                            white: '#FFFFFF',
+                        }
+                    },
+                    fontFamily: {
+                        script: ['"Dancing Script"', 'cursive'],
+                        body: ['"Poppins"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Custom Styles -->
+    <style>
+        .fade-in-up {
+            animation: fadeInUp 1.5s ease-out forwards;
+            opacity: 0;
+            transform: translateY(20px);
+        }
+        
+        @keyframes fadeInUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .delay-100 { animation-delay: 0.1s; }
+        .delay-300 { animation-delay: 0.3s; }
+        .delay-500 { animation-delay: 0.5s; }
+
+        .hover-scale {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .hover-scale:hover {
+            transform: scale(1.03);
+            box-shadow: 0 10px 20px rgba(240, 98, 146, 0.2);
+        }
+    </style>
+</head>
+<body class="bg-brand-soft text-brand-dark font-body antialiased leading-relaxed selection:bg-brand-primary selection:text-brand-dark">
+
+    <!-- Hero Section -->
+    <section class="min-h-screen flex flex-col justify-center items-center text-center p-6 bg-gradient-to-b from-brand-soft via-white to-brand-soft">
+        <div class="fade-in-up">
+            <h1 class="font-script text-6xl md:text-8xl text-brand-accent mb-4 drop-shadow-sm">Happy Birthday 💖</h1>
+        </div>
+        <div class="fade-in-up delay-300">
+            <h2 class="text-2xl md:text-4xl font-light tracking-wide mb-2 text-gray-700">Nadia Estia Putri</h2>
+            <p class="text-lg md:text-xl text-brand-accent font-medium opacity-90">14 February 2026</p>
+        </div>
+        
+        <!-- Scroll indicator -->
+        <div class="absolute bottom-10 animate-bounce fade-in-up delay-500">
+            <svg class="w-6 h-6 text-brand-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Main Content Container -->
+    <div class="max-w-4xl mx-auto px-6 py-12 space-y-24">
+        
+        <!-- Personal Message Section -->
+        <section class="bg-white p-8 md:p-16 rounded-3xl shadow-xl text-center border border-brand-primary/20 hover-scale">
+            <h3 class="font-script text-4xl md:text-5xl text-brand-accent mb-8">A Letter for You</h3>
+            <div class="prose prose-pink mx-auto">
+                <p class="text-xl mb-6 font-medium">My Dearest Nadia,</p>
+                <p class="text-lg text-gray-600 italic leading-loose">
+                    [This is where your heart speaks. Replace this text with your warmest wishes, your favorite memories together, and the reasons why she makes your world brighter. Let her know how special she is to you on this beautiful day.]
+                </p>
+                <div class="mt-8">
+                    <p class="text-xl font-script text-brand-accent">With all my love,</p>
+                    <p class="text-lg mt-1 font-medium">Muhammad Faqih</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Memories / Gallery Section -->
+        <section>
+            <div class="text-center mb-12">
+                <h3 class="font-script text-4xl md:text-5xl text-brand-accent mb-4">Our Beautiful Memories</h3>
+                <p class="text-gray-500">Moments to cherish forever</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Gallery Item 1 -->
+                <div class="group relative aspect-square bg-brand-primary/20 rounded-2xl overflow-hidden shadow-md hover-scale cursor-pointer">
+                    <div class="absolute inset-0 flex items-center justify-center text-brand-accent/50 text-sm font-medium bg-brand-soft/50">
+                        <img src="https://placehold.co/600x600/F8BBD0/4A2C2A?text=Sweet+Memory+1" alt="Memory 1" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                    </div>
+                </div>
+                <!-- Gallery Item 2 -->
+                <div class="group relative aspect-square bg-brand-primary/20 rounded-2xl overflow-hidden shadow-md hover-scale cursor-pointer">
+                    <div class="absolute inset-0 flex items-center justify-center text-brand-accent/50 text-sm font-medium bg-brand-soft/50">
+                        <img src="https://placehold.co/600x600/F8BBD0/4A2C2A?text=Sweet+Memory+2" alt="Memory 2" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                    </div>
+                </div>
+                <!-- Gallery Item 3 -->
+                <div class="group relative aspect-square bg-brand-primary/20 rounded-2xl overflow-hidden shadow-md hover-scale cursor-pointer">
+                    <div class="absolute inset-0 flex items-center justify-center text-brand-accent/50 text-sm font-medium bg-brand-soft/50">
+                         <img src="https://placehold.co/600x600/F8BBD0/4A2C2A?text=Sweet+Memory+3" alt="Memory 3" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Countdown Section -->
+        <section class="text-center bg-brand-white rounded-3xl p-8 md:p-12 shadow-sm border border-brand-primary/30">
+            <h3 class="font-script text-4xl md:text-5xl text-brand-accent mb-10">Counting Down the Moments</h3>
+            
+            <div id="countdown" class="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-8 max-w-3xl mx-auto">
+                <!-- Days -->
+                <div class="bg-brand-soft p-4 rounded-2xl shadow-inner">
+                    <span id="days" class="block text-4xl md:text-5xl font-bold text-brand-accent">00</span>
+                    <span class="text-xs md:text-sm uppercase tracking-wider text-brand-dark opacity-70">Days</span>
+                </div>
+                <!-- Hours -->
+                <div class="bg-brand-soft p-4 rounded-2xl shadow-inner">
+                    <span id="hours" class="block text-4xl md:text-5xl font-bold text-brand-accent">00</span>
+                    <span class="text-xs md:text-sm uppercase tracking-wider text-brand-dark opacity-70">Hours</span>
+                </div>
+                <!-- Minutes -->
+                <div class="bg-brand-soft p-4 rounded-2xl shadow-inner">
+                    <span id="minutes" class="block text-4xl md:text-5xl font-bold text-brand-accent">00</span>
+                    <span class="text-xs md:text-sm uppercase tracking-wider text-brand-dark opacity-70">Minutes</span>
+                </div>
+                <!-- Seconds -->
+                <div class="bg-brand-soft p-4 rounded-2xl shadow-inner">
+                    <span id="seconds" class="block text-4xl md:text-5xl font-bold text-brand-accent">00</span>
+                    <span class="text-xs md:text-sm uppercase tracking-wider text-brand-dark opacity-70">Seconds</span>
+                </div>
+            </div>
+
+            <div id="birthday-message" class="hidden mt-6">
+                 <h2 class="font-script text-5xl md:text-6xl text-brand-accent animate-bounce">Today is your special day 🎉</h2>
+                 <p class="text-xl mt-4 text-gray-600">Enjoy every moment!</p>
+            </div>
+        </section>
+
+        <!-- Closing Section -->
+        <section class="text-center py-16">
+             <div class="w-24 h-1 bg-gradient-to-r from-transparent via-brand-accent to-transparent mx-auto rounded-full mb-8 opacity-50"></div>
+             <p class="text-2xl md:text-3xl font-light italic text-gray-700 mb-6">"May your day be as beautiful as your smile."</p>
+             <p class="text-3xl font-script text-brand-accent">Forever Yours,</p>
+             <div class="mt-4 w-32 h-10 border-b-2 border-brand-primary/50 mx-auto flex items-end justify-center text-gray-400 text-sm">
+                 Faqih
+             </div>
+        </section>
+        
+        <footer class="text-center text-sm text-brand-dark/30 pb-8">
+            <p>Made with ❤️ for Nadia</p>
+        </footer>
+    </div>
+
+    <!-- Logic -->
+    <script src="js/js/script.js"></script>
+</body>
+</html>
