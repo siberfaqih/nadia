@@ -29,3 +29,49 @@ document.addEventListener('DOMContentLoaded', () => {
     // Initial call
     updateCountdown();
 });
+
+// --- YouTube Music Player Configuration ---
+let player;
+let isPlaying = false;
+
+// This function creates an <iframe> (and YouTube player) after the API code downloads.
+window.onYouTubeIframeAPIReady = function() {
+    player = new YT.Player('player', {
+        height: '0',
+        width: '0',
+        videoId: 'ib8DHcaTFag', // Blessing (Anugerah) - Indonesian ver
+        playerVars: {
+            'autoplay': 0, 
+            'controls': 0,
+            'loop': 1,
+            'playlist': 'ib8DHcaTFag' // Required for loop to work
+        },
+        events: {
+            'onReady': onPlayerReady
+        }
+    });
+};
+
+function onPlayerReady(event) {
+    const musicBtn = document.getElementById('music-control');
+    const musicIcon = document.getElementById('music-icon');
+    
+    musicBtn.addEventListener('click', () => {
+        if (isPlaying) {
+            player.pauseVideo();
+            musicIcon.innerText = '🎵'; // Stopped state
+            musicBtn.classList.remove('animate-pulse', 'ring-4', 'ring-brand-accent/30');
+        } else {
+            player.playVideo();
+            musicIcon.innerText = '🎼'; // Playing state
+            musicBtn.classList.add('animate-pulse', 'ring-4', 'ring-brand-accent/30');
+        }
+        isPlaying = !isPlaying;
+    });
+}
+
+// Load the IFrame Player API code asynchronously.
+const tag = document.createElement('script');
+tag.src = "https://www.youtube.com/iframe_api";
+const firstScriptTag = document.getElementsByTagName('script')[0];
+firstScriptTag.parentNode.insertBefore(tag, firstScriptTag);
